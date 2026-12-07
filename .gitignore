@@ -1,0 +1,31 @@
+# Secrets (copy secrets.example.h to secrets.h)
+secrets.h
+
+# PlatformIO
+.pio/
+.vscode/
+
+# Arduino / Visual Micro / Visual Studio
+__vm/
+.vs/
+Debug/
+Release/
+*.sln
+*.vcxproj*
+*.suo
+*.user
+build/
+
+# Simulator build output
+tools/simulator/build/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# .NET bridge
+**/bin/
+**/obj/
+config/local.ps1
+__pycache__/

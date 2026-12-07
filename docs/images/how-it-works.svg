@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b93a3"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="330" rx="14" fill="#0d1117"/>
+
+  <!-- Device -->
+  <rect x="24" y="60" width="190" height="210" rx="12" fill="#ff6a13"/>
+  <rect x="38" y="74" width="162" height="98" rx="4" fill="#0c0e14"/>
+  <rect x="46" y="82" width="24" height="12" rx="3" fill="#ffc440"/>
+  <text x="58" y="92" font-size="9" text-anchor="middle" fill="#0c0e14" font-weight="700">ES</text>
+  <text x="80" y="93" font-size="11" fill="#f0f2f6">⇄</text>
+  <rect x="94" y="82" width="24" height="12" rx="3" fill="#5aaaff"/>
+  <text x="106" y="92" font-size="9" text-anchor="middle" fill="#0c0e14" font-weight="700">EN</text>
+  <text x="48" y="118" font-size="12" fill="#f0f2f6">Where is the train</text>
+  <text x="48" y="134" font-size="12" fill="#f0f2f6">station?</text>
+  <text x="48" y="156" font-size="9" fill="#828a98">¿Dónde está la estación…</text>
+  <text x="119" y="200" font-size="15" text-anchor="middle" fill="#0c0e14" font-weight="700">M5StickC Plus</text>
+  <text x="119" y="218" font-size="12" text-anchor="middle" fill="#0c0e14">or Core2</text>
+  <text x="119" y="246" font-size="11" text-anchor="middle" fill="#0c0e14">mic · screen · speaker*</text>
+
+  <!-- Bridge -->
+  <rect x="330" y="60" width="200" height="210" rx="12" fill="#1c2130" stroke="#3a4256"/>
+  <text x="430" y="92" font-size="16" text-anchor="middle" fill="#f0f2f6" font-weight="700">Bridge on your PC</text>
+  <text x="430" y="112" font-size="12" text-anchor="middle" fill="#828a98">.NET 10 · keeps the API key</text>
+  <rect x="350" y="128" width="160" height="30" rx="6" fill="#262c3d"/>
+  <text x="430" y="148" font-size="12" text-anchor="middle" fill="#f0f2f6">UDP discovery</text>
+  <rect x="350" y="166" width="160" height="30" rx="6" fill="#262c3d"/>
+  <text x="430" y="186" font-size="12" text-anchor="middle" fill="#f0f2f6">PCM → WAV</text>
+  <rect x="350" y="204" width="160" height="30" rx="6" fill="#262c3d"/>
+  <text x="430" y="224" font-size="12" text-anchor="middle" fill="#f0f2f6">language detection</text>
+  <text x="430" y="256" font-size="11" text-anchor="middle" fill="#828a98">nothing stored on disk</text>
+
+  <!-- API -->
+  <rect x="640" y="60" width="196" height="210" rx="12" fill="#1c2130" stroke="#3a4256"/>
+  <text x="738" y="92" font-size="16" text-anchor="middle" fill="#f0f2f6" font-weight="700">OpenAI API</text>
+  <rect x="656" y="114" width="164" height="38" rx="6" fill="#262c3d"/>
+  <text x="738" y="131" font-size="12" text-anchor="middle" fill="#f0f2f6">1 · speech to text</text>
+  <text x="738" y="146" font-size="10" text-anchor="middle" fill="#828a98">gpt-transcribe</text>
+  <rect x="656" y="160" width="164" height="38" rx="6" fill="#262c3d"/>
+  <text x="738" y="177" font-size="12" text-anchor="middle" fill="#f0f2f6">2 · translate</text>
+  <text x="738" y="192" font-size="10" text-anchor="middle" fill="#828a98">gpt-4.1-mini</text>
+  <rect x="656" y="206" width="164" height="38" rx="6" fill="#262c3d"/>
+  <text x="738" y="223" font-size="12" text-anchor="middle" fill="#f0f2f6">3 · text to speech*</text>
+  <text x="738" y="238" font-size="10" text-anchor="middle" fill="#828a98">gpt-4o-mini-tts</text>
+
+  <!-- Arrows device <-> bridge -->
+  <line x1="218" y1="118" x2="324" y2="118" stroke="#8b93a3" stroke-width="2" marker-end="url(#a)"/>
+  <text x="272" y="106" font-size="11" text-anchor="middle" fill="#c9ced8">audio, 16 kHz</text>
+  <text x="272" y="138" font-size="10" text-anchor="middle" fill="#828a98">streamed while A is held</text>
+  <line x1="324" y1="200" x2="218" y2="200" stroke="#8b93a3" stroke-width="2" marker-end="url(#a)"/>
+  <text x="272" y="190" font-size="11" text-anchor="middle" fill="#c9ced8">JSON text</text>
+  <text x="272" y="220" font-size="10" text-anchor="middle" fill="#828a98">+ voice PCM*</text>
+  <text x="272" y="292" font-size="11" text-anchor="middle" fill="#828a98">WiFi · local network · HTTP</text>
+
+  <!-- Arrows bridge <-> API -->
+  <line x1="534" y1="132" x2="634" y2="132" stroke="#8b93a3" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="634" y1="200" x2="534" y2="200" stroke="#8b93a3" stroke-width="2" marker-end="url(#a)"/>
+  <text x="584" y="292" font-size="11" text-anchor="middle" fill="#828a98">HTTPS</text>
+
+  <text x="24" y="36" font-size="14" fill="#f0f2f6" font-weight="700">Hold A, speak, release</text>
+  <text x="836" y="36" font-size="11" text-anchor="end" fill="#828a98">* boards with a speaker and PSRAM (Core2)</text>
+</svg>

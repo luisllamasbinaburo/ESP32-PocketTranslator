@@ -1,0 +1,37 @@
+name: Build and test
+on: [push, pull_request, workflow_dispatch]
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: dotnet build pc/TranslatorBridge -c Release
+      - run: python tests/integration.py
+
+  firmware:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        board: [m5stack_stickc_plus, m5stack_core2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - run: arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      - run: arduino-cli core install esp32:esp32@4.0.0 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      - run: arduino-cli lib install M5Unified@0.3.1 M5GFX@0.3.1 ArduinoJson@6.19.2
+      # Builds with secrets.example.h (the device then shows "Setup needed")
+      - run: arduino-cli compile --fqbn esp32:esp32:${{ matrix.board }} --warnings default PocketTranslator
+
+  simulator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S tools/simulator -B tools/simulator/build && cmake --build tools/simulator/build
+      - run: mkdir -p out && tools/simulator/build/translator_sim out && ls -la out
